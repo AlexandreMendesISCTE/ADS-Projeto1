@@ -1,0 +1,28 @@
+Projeto 1 - Ferramenta de Análise de Métricas de Código
+O objetivo deste projeto é desenvolver uma aplicação em Java, baseada no Java Development Tools (JDT) e no metamodelo AST, para analisar métricas de software a partir do código-fonte de projetos Java.
+A aplicação deverá permitir ler automaticamente todos os ficheiros de um projeto, calcular métricas de qualidade, apresentar os resultados de forma interativa e permitir a exportação de relatórios para formatos como CSV.
+
+  Requisitos Funcionais:
+a) Leitura Automática do Código:
+
+Percorrer um diretório ou projeto Maven e carregar todos os ficheiros .java;
+Construir a AST de cada ficheiro usando a API do Eclipse JDT.
+b) Cálculo de Métricas:
+Para cada classe identificada no projeto:
+
+LOC (Lines of Code): número de linhas de código por classe e por método;
+Número de atributos e métodos;
+Complexidade ciclomática de McCabe por método;
+CBO (Coupling Between Objects): número de classes acopladas;
+DIT (Depth of Inheritance Tree): profundidade na hierarquia de herança;
+NOC (Number of Children): número de subclasses diretas;
+(Opcional) Fan-in / Fan-out, LCOM (Lack of Cohesion of Methods).
+c)  Interface de Utilizador:
+
+Interface gráfica simples (Swing ou JavaFX);
+Tabela interativa com as métricas por classe;
+Botões para analisar diretório e exportar resultados.
+d)  Exportação:
+
+Exportar os resultados para ficheiro CSV;
+(Opcional) Exportar também para JSON ou XLSX.
